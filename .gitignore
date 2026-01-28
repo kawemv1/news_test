@@ -1,0 +1,17 @@
+# Environment variables (CRITICAL: contains API keys)
+.env
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database files
+*.db
+
+# Mac system files
+.DS_Store
